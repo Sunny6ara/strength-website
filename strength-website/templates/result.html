@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Result - Strength Finder</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>✅ Thank you, {{name}}!</h1>
+    <h2>Detected Strengths:</h2>
+    <ul>
+      {% for s in strengths %}
+        <li>{{ s }}</li>
+      {% endfor %}
+    </ul>
+    <a href="/">🔙 Go Back</a>
+  </div>
+</body>
+</html>
